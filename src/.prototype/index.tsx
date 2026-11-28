@@ -1,6 +1,6 @@
 import React from 'react'
 
-import Home from '../3zK1CcdEeTpYW1p8gcyHMv.frame'
+import Home from '../.frame'
 
 /** The size every frame draws at, unless one exports its own. */
 export const viewport = 'web'
