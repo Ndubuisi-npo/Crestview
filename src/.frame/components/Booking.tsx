@@ -112,12 +112,12 @@ export function Booking({ initialState = 'default' }: { initialState?: 'default'
                   <input required value={name} onChange={(e) => setName(e.target.value)} placeholder="Adaeze Okonkwo" className={inputCls} />
                 </Field>
                 <Field label="Email">
-                  <input required type="email" defaultValue="adaeze.okonkwo@nhs.net" className={inputCls} />
+                  <input required type="email" placeholder="you@example.com" className={inputCls} />
                 </Field>
                 <Field label="WhatsApp number">
                   <div className="flex">
                     <div className="relative">
-                      <select defaultValue="+44" className={`${inputCls} w-[88px] appearance-none rounded-r-none border-r-0 pr-7`}>
+                      <select defaultValue="+234" className={`${inputCls} w-[88px] appearance-none rounded-r-none border-r-0 pr-7`}>
                         <option>+44</option>
                         <option>+1</option>
                         <option>+234</option>
@@ -125,7 +125,7 @@ export function Booking({ initialState = 'default' }: { initialState?: 'default'
                       </select>
                       <ChevronDown className="pointer-events-none absolute right-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
                     </div>
-                    <input required type="tel" defaultValue="7700 900 412" className={`${inputCls} min-w-0 flex-1 rounded-l-none`} />
+                    <input required type="tel" placeholder="0800 000 0000" className={`${inputCls} min-w-0 flex-1 rounded-l-none`} />
                   </div>
                 </Field>
                 <Field label="Property of interest" className="sm:col-span-2">
@@ -142,7 +142,7 @@ export function Booking({ initialState = 'default' }: { initialState?: 'default'
                   </div>
                 </Field>
                 <Field label="Preferred date">
-                  <input type="date" defaultValue="2024-12-07" className={inputCls} />
+                  <input type="date" className={inputCls} />
                 </Field>
                 <Field label="Your time zone">
                   <div className="relative">

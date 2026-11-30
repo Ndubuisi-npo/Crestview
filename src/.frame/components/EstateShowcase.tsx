@@ -14,10 +14,10 @@ const FEATURES = [
 ]
 
 const UPDATES = [
-  { date: 'Oct 2024', title: 'Phase II roofing complete', body: 'All 48 semi-detached units roofed. Window installation begins on Block C.', done: true },
-  { date: 'Aug 2024', title: 'Clubhouse frame topped out', body: 'Pool excavation and tennis court base laid.', done: true },
-  { date: 'May 2024', title: 'Drainage network finished', body: '3.2 km of covered channels inspected and signed off by LASBCA.', done: true },
-  { date: 'Q1 2025', title: 'Phase II handover', body: 'Keys to first 24 owners, with snag-list walkthroughs on video for diaspora buyers.', done: false },
+  { date: 'Demo update', title: 'Phase II roofing complete', body: 'All 48 semi-detached units roofed. Window installation begins on Block C.', done: true },
+  { date: 'Demo update', title: 'Clubhouse frame topped out', body: 'Pool excavation and tennis court base laid.', done: true },
+  { date: 'Demo update', title: 'Drainage network finished', body: '3.2 km of covered channels completed in this example project.', done: true },
+  { date: 'Demo update', title: 'Phase II handover', body: 'Example handover milestone for the demo timeline.', done: false },
 ]
 
 type Tab = 'plan' | 'progress'

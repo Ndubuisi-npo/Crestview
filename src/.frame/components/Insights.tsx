@@ -7,9 +7,9 @@ const LEAD = {
   category: 'Market report',
   title: 'Gwarinpa or Lugbe? Where Abuja’s next decade of growth is heading',
   excerpt:
-    'With the Airport Road expansion complete and rents in Gwarinpa up 34% since 2022, we compare yields, title security and commute times for buyers choosing between Abuja’s two busiest corridors.',
+    'An illustrative comparison of yields, title checks and commute times for buyers considering Abuja’s corridors. This sample is not current market research or investment advice.',
   read: '9 min read',
-  date: '14 Nov 2024',
+  date: 'Demo content',
   image: IMAGES.abuja,
 }
 
@@ -18,14 +18,14 @@ const POSTS = [
     category: 'Lagos',
     title: 'Ibeju-Lekki after the Dangote refinery: what land prices are really doing',
     read: '6 min read',
-    date: '28 Oct 2024',
+    date: 'Demo content',
     image: IMAGES.land,
   },
   {
     category: 'Buyer’s guide',
     title: 'Buying off-plan from abroad: seven things to check before you pay a deposit',
     read: '7 min read',
-    date: '9 Oct 2024',
+    date: 'Demo content',
     image: IMAGES.construction,
   },
 ]

@@ -1,17 +1,45 @@
 import React from 'react'
 
 import { Logo } from './Logo'
+import { WHATSAPP, WHATSAPP_NUMBER } from './data'
 
-const OFFICES = [
-  { city: 'Lagos — Head office', lines: ['Plot 14, Admiralty Way', 'Lekki Phase 1, Lagos'], phone: '+234 809 000 1234' },
-  { city: 'Abuja', lines: ['22 Aminu Kano Crescent', 'Wuse II, Abuja FCT'], phone: '+234 809 000 5678' },
-  { city: 'London — Diaspora desk', lines: ['3rd Floor, 1 Canada Square', 'Canary Wharf, E14 5AB'], phone: '+44 20 3870 4410' },
-]
-
-const COLUMNS = [
-  { title: 'Properties', links: ['Lekki', 'Ibeju-Lekki', 'Ikoyi', 'Abuja-Gwarinpa', 'Lugbe'] },
-  { title: 'Company', links: ['About Crestview', 'Completed estates', 'Careers', 'Press'] },
-  { title: 'Buyers', links: ['Payment plans', 'Diaspora buyers', 'Title documents', 'FAQs'] },
+const COLUMNS: { title: string; links: { label: string; href: string; external?: boolean }[] }[] = [
+  {
+    title: 'Properties',
+    links: [
+      { label: 'Lekki', href: '#properties' },
+      { label: 'Ibeju-Lekki', href: '#properties' },
+      { label: 'Ikoyi', href: '#properties' },
+      { label: 'Abuja-Gwarinpa', href: '#properties' },
+      { label: 'Lugbe', href: '#properties' },
+    ],
+  },
+  {
+    title: 'Company',
+    links: [
+      { label: 'About Crestview', href: '#trust' },
+      { label: 'Completed estates', href: '#estate' },
+      {
+        label: 'Careers',
+        href: `${WHATSAPP}?text=${encodeURIComponent('Hi, I would like to ask about careers at Crestview.')}`,
+        external: true,
+      },
+      {
+        label: 'Press',
+        href: `${WHATSAPP}?text=${encodeURIComponent('Hi, I have a press inquiry for Crestview.')}`,
+        external: true,
+      },
+    ],
+  },
+  {
+    title: 'Buyers',
+    links: [
+      { label: 'Payment plans', href: '#payment' },
+      { label: 'Diaspora buyers', href: '#diaspora' },
+      { label: 'Title documents', href: '#trust' },
+      { label: 'FAQs', href: '#booking' },
+    ],
+  },
 ]
 
 export function Footer() {
@@ -25,7 +53,7 @@ export function Footer() {
               <span className="font-display text-xl font-semibold tracking-tight">Crestview Properties</span>
             </div>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/65">
-              Titled homes and land in Lagos and Abuja, for Nigerians at home and abroad. RC 845219.
+              A real estate website demo. Details shown are illustrative.
             </p>
           </div>
           <div className="grid grid-cols-2 gap-10 sm:grid-cols-3">
@@ -34,9 +62,14 @@ export function Footer() {
                 <p className="text-sm font-semibold text-brass-light">{c.title}</p>
                 <ul className="mt-4 space-y-2.5">
                   {c.links.map((l) => (
-                    <li key={l}>
-                      <a href="#top" className="text-sm text-white/70 transition-colors duration-150 hover:text-white">
-                        {l}
+                    <li key={l.label}>
+                      <a
+                        href={l.href}
+                        target={l.external ? '_blank' : undefined}
+                        rel={l.external ? 'noreferrer' : undefined}
+                        className="text-sm text-white/70 transition-colors duration-150 hover:text-white"
+                      >
+                        {l.label}
                       </a>
                     </li>
                   ))}
@@ -46,23 +79,22 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 grid gap-8 border-t border-white/10 pt-10 sm:grid-cols-3">
-          {OFFICES.map((o) => (
-            <address key={o.city} className="not-italic">
-              <p className="text-sm font-semibold">{o.city}</p>
-              {o.lines.map((line) => (
-                <p key={line} className="mt-1 text-sm text-white/65">
-                  {line}
-                </p>
-              ))}
-              <p className="mt-2 text-sm text-brass-light">{o.phone}</p>
-            </address>
-          ))}
+        <div className="mt-16 border-t border-white/10 pt-10">
+          <p className="text-sm font-semibold">Demo contact</p>
+          <a
+            href={WHATSAPP}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`Chat or call Crestview on WhatsApp at ${WHATSAPP_NUMBER}`}
+            className="mt-2 inline-block text-sm text-brass-light transition-colors hover:text-white"
+          >
+            Chat or call on WhatsApp · {WHATSAPP_NUMBER}
+          </a>
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:justify-between">
-          <p>© 2024 Crestview Properties Ltd. Registered with LASRERA (LASRERA/DEV/0418) and REDAN.</p>
-          <p>Prices and exchange rates are indicative and subject to contract.</p>
+          <p>© {new Date().getFullYear()} Crestview Properties.</p>
+          <p>Property, progress, and market details are illustrative demo content.</p>
         </div>
       </div>
     </footer>

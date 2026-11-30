@@ -13,7 +13,7 @@ const PARTNERS = ['Stanbic IBTC', 'Access Bank', 'FBNQuest', 'Zenith Bank', 'Lag
 
 export function Trust() {
   return (
-    <section className="border-t border-line bg-bone">
+    <section id="trust" className="scroll-mt-20 border-t border-line bg-bone">
       <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:py-32">
         <div className="grid gap-12 lg:grid-cols-[7fr_5fr] lg:items-end">
           <div>
@@ -66,7 +66,7 @@ export function Trust() {
         </div>
 
         <div className="mt-20 border-t border-line pt-10">
-          <p className="text-sm text-muted">Mortgage and escrow partners · Registered with LASRERA and REDAN</p>
+          <p className="text-sm text-muted">Example financial institutions · No affiliation implied</p>
           <div className="mt-6 grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-3 lg:grid-cols-6">
             {PARTNERS.map((p) => (
               <span key={p} className="whitespace-nowrap font-display text-lg font-semibold tracking-tight text-ink/45">

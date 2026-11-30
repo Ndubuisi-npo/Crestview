@@ -148,4 +148,5 @@ export const IMAGES = {
   portrait3: 'https://cdn.magicpatterns.com/patterns/generated-images/0ce0b524-8959-4e3e-bd19-d708d78e2637.jpg',
 }
 
-export const WHATSAPP = 'https://wa.me/2348090001234'
+export const WHATSAPP_NUMBER = '+234 0800000000'
+export const WHATSAPP = 'https://wa.me/2340800000000'
